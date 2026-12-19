@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --brand-sand: #E8DEC8;
+  --brand-light: #F3ECE0;
+  --brand-brown: #3B2314;
+  --brand-gold: #B88A3E;
+  --brand-accent: #C59B27;
+  --brand-white: #FFFFFF;
+  color: var(--brand-brown);
+  background: var(--brand-light);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
